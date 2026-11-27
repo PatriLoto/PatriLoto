@@ -26,7 +26,7 @@
 - 🔭 Previous Projects: [Science Core Bilingual Development](https://github.com/ScienceCore/climaterisk) and [Accessible Open Science](https://www.metadocencia.org/proyecto/nasa-spanish/)
 - 🌱 Previous Collaborations: I've collaborated with the organization of [LatinR - 2025](https://latinr.org/en/sobre/equipo/), and I was part of the Book Dash Planning Committee (2024 edition) organized by [The Turing Way](https://github.com/the-turing-way/the-turing-way).
 - 🤝 I’m learning about teaching techniques for virtual environments and NLP with Python.
-- 👯 I'm member of several open science communities: [RSE Argentina](https://rse-argentina.github.io/) | [R-Ladies+](https://www.meetup.com/rladies-resistencia-corrientes/) | [LatinR](https://latinr.org/en/sobre/equipo/) | [Metadocencia](https://www.metadocencia.org/) | [rOpenSci](https://ropensci.org/es/blog/2026/06/09/champions-2026/)
+- 👯 I'm member of several open science communities: [RSE Argentina](https://rse-argentina.github.io/) | [rOpenSci](https://ropensci.org/es/blog/2026/06/09/champions-2026/) | [R-Ladies+](https://www.meetup.com/rladies-resistencia-corrientes/) | [LatinR](https://latinr.org/en/sobre/equipo/) | [Metadocencia](https://www.metadocencia.org/) 
 
 
 **📚 Conferences and Events**
